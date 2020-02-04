@@ -1,0 +1,14 @@
+# 1.2 basic survey and requirements 
+ sl no.|observations from survey|requirements|
+-------|------------------------|------------|
+1.|cost |machine should be built with minimum budget|
+2.|materials to be used|materials used to build must be non toxic and light weight|
+3.|no. of operation|the machine should work fine for many no. of times|
+4.|no. of levels in the game|there should atleast be 3 levels|
+5.|difficulty of the game|medium|
+
+## 1.2 identifying clients objectives
+sl no.|objectives|
+------|----------|
+1.|machine should be of mechatronics|
+2.|machine should be 
