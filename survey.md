@@ -8,7 +8,11 @@
 5.|difficulty of the game|medium|
 
 ## 1.2 identifying clients objectives
+step 1: prepare a list of design objectives
+
 sl no.|objectives|
 ------|----------|
 1.|machine should be of mechatronics|
-2.|machine should be 
+2.|machine should be interesting enough |
+3.|machine should be user friendly|
+4.|machine should have correct indications of levels start and end|
