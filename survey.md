@@ -15,4 +15,7 @@ sl no.|objectives|
 1.|machine should be of mechatronics|
 2.|machine should be interesting enough |
 3.|machine should be user friendly|
-4.|machine should have correct indications of levels start and end|
+4.|machine should have correct indications of levels, start, end and score|
+
+### problem definition version 1.1: 
+design  a mechatronic gaming machine which is interesting, user friendly including various levels and correct indications of levels start end and scores. 
